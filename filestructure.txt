@@ -1,0 +1,45 @@
+.
+├── Controllers
+│   ├── AuthController.cs
+│   └── OrdersController.cs
+├── DTOs
+│   ├── AuthResponseDto.cs
+│   ├── CreateOrderDto.cs
+│   ├── LoginDto.cs
+│   ├── OrderDto.cs
+│   ├── RegisterDto.cs
+│   └── UpdateOrderDto.cs
+├── Migrations
+│   ├── 20251130050429_InitialCreate.Designer.cs
+│   ├── 20251130050429_InitialCreate.cs
+│   ├── 20251130054430_FixOrderUserIdFK.Designer.cs
+│   ├── 20251130054430_FixOrderUserIdFK.cs
+│   ├── 20251130062948_FixUserForeignKey.Designer.cs
+│   ├── 20251130062948_FixUserForeignKey.cs
+│   ├── 20251130064040_UpdateUserIdMapping.Designer.cs
+│   ├── 20251130064040_UpdateUserIdMapping.cs
+│   └── ApplicationDbContextModelSnapshot.cs
+├── Models
+│   ├── ApplicationDbContext.cs
+│   ├── ApplicationUser.cs
+│   └── Order.cs
+├── OrderManagementAPI.csproj
+├── OrderManagementAPI.sln
+├── Program.cs
+├── Properties
+│   └── launchSettings.json
+├── ScreenShots
+│   ├── CreateOrder.png
+│   ├── DeleteOrder.png
+│   ├── GetAllOrders.png
+│   ├── LoginJWT.png
+│   ├── RegisterToken.png
+│   ├── Unauthorized401.png
+│   └── UpdateOrder.png
+├── Services
+│   └── TokenService.cs
+├── appsettings.Development.json
+├── appsettings.json
+└── filestructure.txt
+
+8 directories, 35 files
